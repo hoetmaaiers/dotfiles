@@ -24,6 +24,7 @@ Guidance for AI agents working in this dotfiles repo.
 | `git` | `~/.gitconfig` |
 | `colima` | Template only — see below |
 | `nvim` | LazyVim-based; lua under `.config/nvim/` |
+| `rex` | `~/.config/rex/init.lua`; macOS Rex shortcuts and HPC palette actions |
 | `direnv`, `herdr`, `lsd`, `nix`, `proxychains`, `ssh`, `tmux`, `tmuxinator`, `vim`, `atuin` | Standard XDG or home-path configs |
 | `lmod` | Pixi modulefiles; loaded from fish on Linux HPC |
 

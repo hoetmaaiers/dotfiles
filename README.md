@@ -37,6 +37,7 @@ brew bundle
 | `nix`         | `~/.config/nix/nix.conf`                                     |
 | `nvim`        | `~/.config/nvim/`                                            |
 | `proxychains` | `~/.proxychains/proxychains.conf`                            |
+| `rex`         | `~/.config/rex/init.lua` (macOS, including HPC actions)      |
 | `ssh`         | `~/.ssh/config`, `~/.ssh/rc`                                 |
 | `tmux`        | `~/.tmux.conf`                                               |
 | `tmuxinator`  | `~/.config/tmuxinator/`                                      |
