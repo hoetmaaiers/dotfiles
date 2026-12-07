@@ -68,7 +68,7 @@ serve_pac = true
 #           reachable even when the tunnel is down.
 
 [domains]
-proxy  = ["vito.be", "vito.local", "int.vito.be", "int.energyville.be"]
+proxy  = ["vito.be", "vito.local", "int.vito.be", "int.energyville.be", "vitoresearch.atlassian.net", "atlassian.com"]
 direct = ["byod.vito.be"]
 
 [credentials]
