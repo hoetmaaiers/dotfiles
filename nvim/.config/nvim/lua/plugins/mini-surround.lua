@@ -1,8 +1,12 @@
--- disable mini.surround default mappings (including 's')
-require("mini.surround").setup({
-  mappings = {
-    add = "", -- s
-    delete = "", -- ds
-    replace = "", -- cs
+return {
+  {
+    "nvim-mini/mini.surround",
+    opts = {
+      mappings = {
+        add = "",
+        delete = "",
+        replace = "",
+      },
+    },
   },
-})
+}
