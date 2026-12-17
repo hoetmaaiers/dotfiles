@@ -1,12 +1,10 @@
 -- Keymaps are automatically loaded on the VeryLazy event
 -- Default keymaps that are always set: https://github.com/LazyVim/LazyVim/blob/main/lua/lazyvim/config/keymaps.lua
 -- Add any additional keymaps here
---
---
---
--- remove LazyVim's leap keymaps
-vim.keymap.del({ "n", "x", "o" }, "s")
-vim.keymap.del({ "n", "x", "o" }, "S")
+
+-- Copy to system clipboard (uses native OSC 52 automatically over SSH)
+vim.keymap.set({ "n", "x" }, "<leader>y", '"+y', { desc = "Yank to system clipboard" })
+vim.keymap.set("n", "<leader>yy", '"+yy', { desc = "Yank line to system clipboard" })
 
 vim.keymap.set("n", "<leader>s?", "?", { desc = "Search backward" })
 
@@ -23,10 +21,13 @@ vim.keymap.set("n", "?", function()
     "  Space, f, F   Find files in current directory",
     "  Space, f, g   Find Git-tracked files",
     "  Space, f, r   Recent files",
+    "  Space, f, p   Switch project",
     "  Space, f, c   Find Neovim config files",
     "  Space, e      File explorer",
+    "  -             Edit parent directory (Oil)",
     "  Space, ,      Switch buffer",
     "  Space, b, d   Close buffer",
+    "  Space, H / h  Harpoon add / menu (Space, 1-5 jump)",
     "",
     "  SEARCH",
     "  Space, /      Search text in project",
@@ -38,11 +39,11 @@ vim.keymap.set("n", "?", function()
     "  Space, s, r   Search and replace",
     "  Space, s, ?   Search backward in file",
     "",
-    "  IN THE FZF FILE PICKER",
+    "  IN THE SNACKS PICKER",
     "  Enter         Open selection",
     "  Ctrl-s        Open in horizontal split",
     "  Ctrl-v        Open in vertical split",
-    "  F4            Toggle preview",
+    "  Alt-p         Toggle preview",
     "",
     "  CODE & GIT",
     "  Space, c, f   Format buffer",
