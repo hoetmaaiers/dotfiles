@@ -3,6 +3,14 @@ return {
   { "akinsho/bufferline.nvim", enabled = false },
   { "folke/noice.nvim", enabled = false },
 
+  -- Wide centered bottom floating bar instead of bottom-right helix box
+  {
+    "folke/which-key.nvim",
+    opts = {
+      preset = "modern",
+    },
+  },
+
   -- Edit directories like a Vim buffer (lazy-loaded on `-` or `:Oil`)
   {
     "stevearc/oil.nvim",
