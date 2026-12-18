@@ -50,17 +50,4 @@ return {
       { "<leader>ci", "<cmd>PasteImage<cr>", ft = { "markdown", "markdown.mdx" }, desc = "Paste Image" },
     },
   },
-  {
-    "folke/tokyonight.nvim",
-    optional = true,
-    opts = function(_, opts)
-      local prev = opts.on_highlights
-      opts.on_highlights = function(hl, c)
-        if prev then
-          prev(hl, c)
-        end
-        hl["@markup.raw.markdown_inline"] = { bg = c.bg_dark, fg = c.blue }
-      end
-    end,
-  },
 }
